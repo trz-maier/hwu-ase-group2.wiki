@@ -3,6 +3,7 @@ Application Outline and notes below:
 # Models and relevant properties
 
 ## Item
+
 Properties:
 * id [string]
 * name [string]
@@ -13,6 +14,7 @@ Methods:
 * add()
 
 ## Order
+
 Properties:
 * customerId [int]
 * datetime [String]
@@ -20,15 +22,18 @@ Properties:
 * itemName [string]
 * itemCategory [enum]
 * itemPrice [double]
+
 Methods:
 * add()
 
 ## Cart
+
 Properties:
 * orderId [int]
 * customerId [int]
 * cartDiscount [double]
 * cartTotal [double]
+
 Methods:
 * calcDiscount()
 * calcTotal()
