@@ -29,7 +29,7 @@ Methods:
 ## Cart
 
 Properties:
-* orderId [int]
+* cartId [int]
 * customerId [int]
 * cartDiscount [double]
 * cartTotal [double]
