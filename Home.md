@@ -2,15 +2,37 @@ Application Outline and notes below:
 
 # Models and relevant properties
 
-## Items/Products
+## Item
 Properties:
 * id [string]
-* Name[string]
-* Category [enum]
-* Price [double]
+* name [string]
+* category [enum]
+* price [double]
+Methods:
+* add()
 
-## Orders
-*//TODO*
+## Order
+Properties:
+* customerId [int]
+* datetime [String]
+* itemId [string]
+* itemName [string]
+* itemCategory [enum]
+* itemPrice [double]
+Methods:
+* add()
+
+## Cart
+Properties:
+* orderId [int]
+* customerId [int]
+* cartDiscount [double]
+* cartTotal [double]
+Methods:
+* calcDiscount()
+* calcTotal()
+* add()
+
 
 # Classes
 
