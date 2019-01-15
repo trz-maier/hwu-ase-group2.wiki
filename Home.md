@@ -8,6 +8,7 @@ Properties:
 * name [string]
 * category [enum]
 * price [double]
+
 Methods:
 * add()
 
