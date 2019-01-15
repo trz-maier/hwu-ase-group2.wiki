@@ -1,3 +1,5 @@
+Application Outline and notes below:
+
 # Models and relevant properties
 
 ## Items/Products
