@@ -4,10 +4,10 @@ Application Outline and notes below:
 
 ## Items/Products
 Properties:
-* Description [string]
+* id [string]
+* Name[string]
 * Category [enum]
-* id
-* Name [string] (added by us)
+* Price [double]
 
 ## Orders
 *//TODO*
