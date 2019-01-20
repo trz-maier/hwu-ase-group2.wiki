@@ -5,39 +5,44 @@ Application Outline and notes below:
 ## Item
 
 Properties:
-* id [string]
-* name [string]
+* id [uid]
 * category [enum]
-* price [double]
+* name [String]
+* price [float]
 
 Methods:
 * add()
+
+## Order Item
+
+Properties:
+* customerId [String]
+* timestamp [date]
+* item: Item
+
+Methods:
+
 
 ## Order
 
 Properties:
 * customerId [int]
 * datetime [String]
-* itemId [string]
-* itemName [string]
-* itemCategory [enum]
-* itemPrice [double]
+* orderItems [ArrayList<OrderItem>]
+* bill [Bill]
 
 Methods:
-* add()
+* addOrderItem()
 
-## Cart
+## Bill
 
 Properties:
-* cartId [int]
-* customerId [int]
-* cartDiscount [double]
-* cartTotal [double]
+* subtotal [float]
+* discount [float]
+* total [float]
 
 Methods:
-* calcDiscount()
-* calcTotal()
-* add()
+* showBill [String]
 
 
 # Classes
