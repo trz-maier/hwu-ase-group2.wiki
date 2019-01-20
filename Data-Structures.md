@@ -3,13 +3,12 @@
 * relatively quick to search
 * adding and removing inventory items is expected to be rare
 
-## Orders - HashMap (key: orderId, value: ArrayList of Order Items)
+## Orders - ArrayList of Order objects
+* keeps orders sorted in the order they are added
 * easy to add new orders
-* easy to search for orders
 * iterating through orders only required at application exit
-* keep the order in which items are added to the pending order
-* easy to cycle through all items to calculate total and discount
 
-
-
-
+## OrderItems - ArrayList of Item objects
+- keeps order items in the order they were added
+- easy to add a new item to the end of the list
+- easy to access and remove items by index
