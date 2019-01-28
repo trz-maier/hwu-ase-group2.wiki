@@ -1,57 +1,16 @@
 Application Outline and notes below:
 
-# Models and relevant properties
+# Report notes
 
-## Item
+## About Use Case Diagram
+`//TODO`
+## About Sequence Diagram
+`//TODO`
+## About Class UML Diagram
+The following assumptions were made in making the diagram:
 
-Properties:
-* id [uid]
-* category [enum]
-* name [String]
-* price [float]
-
-Methods:
-* add()
-
-## Order Item
-
-Properties:
-* customerId [String]
-* timestamp [date]
-* item: Item
-
-Methods:
-
-
-## Order
-
-Properties:
-* customerId [int]
-* datetime [String]
-* orderItems [ArrayList<OrderItem>]
-* bill [Bill]
-
-Methods:
-* addOrderItem()
-
-## Bill
-
-Properties:
-* subtotal [float]
-* discount [float]
-* total [float]
-
-Methods:
-* showBill [String]
-
-
-# Classes
-
-*//TODO: CRC for model classes*  
-*//TODO: UML for all classes* 
-
-# Program Flow
-
-1. In `main` load pre-existing data from 
-    1. `FileReader:loadItems`
-    2. `Filereader:loadOrders`
+* We are assuming that prices will not be changed for the items throughout the usage cycle, since that is not part of the requirements and would cause inconsistencies between generated reports of different time periods.
+* For the `TreeMap` data structure, we will be assuming that items will be having an id with a name prefix along the lines of `<item_name><unique_id>` so as to provide both an alphabetically (pre)sorted list of items in the inventory, as well as efficient retrieval through their id being used as a key for the TreeMap. This further means that we do not expect item name's to be changed.
+* The following objects are omitted from the UML diagram as their usage will be dependent on the implementation and each will be used as-needed.
+  * Getter/Setter methods for classes
+  * Data structures for internal, local variables in method implementations  
