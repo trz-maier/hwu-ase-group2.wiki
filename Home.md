@@ -1,5 +1,3 @@
-Application Outline and notes below:
-
 # Development stages
 
 ## Sprint 1
@@ -7,4 +5,8 @@ Application Outline and notes below:
 ## Sprint 2
 `//TODO`
 ## Sprint 3
+`//TODO`
+## Sprint 4
+`//TODO`
+## Sprint 5
 `//TODO`
