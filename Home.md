@@ -16,7 +16,7 @@
 `//TODO`
 
 
-## Advanced Ideas
+## Feature ideas
 Based on the sprints we could add some additional features which we can implement if we feel we have not programmed enough(just some ideas).
 
 * Add different priorities to Logging messages(like error, info, warning) or add tag system to Logging messages. And you can filter what type of message do you want to see(maybe like in android https://developer.android.com/reference/android/util/Log). 
@@ -27,3 +27,5 @@ Based on the sprints we could add some additional features which we can implemen
 * Add possibility to change the speed of order processing
 * Add food and drink preparation queues
 * Add priority queue
+
+## Selected for development
